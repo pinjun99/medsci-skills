@@ -26,9 +26,7 @@ nephrology, glomerulonephritis, acute kidney injury, chronic kidney disease, dia
 - **Field:** Nephrology (general, flagship)
 
 ## Special Notes
-JASN is highly selective. Requires a separate Significance Statement (≤120 words) written for a general audience. Strictly limits display items to 8 combined figures/tables. AI policy: language editing only, disclose in Methods/Acknowledgments, AI images banned.
+JASN is highly selective. Original Research Articles are limited to 4,500 words for basic research or 3,500 words for clinical research, including Methods, and up to 6 figures and 6 tables. Include up to three Key Points (140 characters each). AI policy: language editing only, disclose in Methods/Acknowledgments, AI images banned.
 
 ## Verification
-- **Source:** JASN Instructions to Authors, read during maintainer review of PR #330 — verification record: https://github.com/Aperivue/medsci-skills/pull/330#issuecomment-4968075916
-- **Date:** 2026-07-14
-- **Note:** the 3,000-word body ("excluding methods, references, figure legends, and tables"), the ≤120-word Significance Statement and the 8-display-item cap were each confirmed against the journal's own instructions. A direct URL is not recorded here because none was captured at the time and the publisher blocks automated retrieval; supplying one now would be a guess, not a citation. Replace this with the canonical instructions URL when someone next opens it.
+- **Source:** [Issue #813](https://github.com/Aperivue/medsci-skills/issues/813) records the 2026-12-25 comparison with JASN's author information.

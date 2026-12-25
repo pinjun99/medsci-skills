@@ -78,4 +78,23 @@ fi
 if [ "$status" -eq 0 ]; then
   echo "PASS: acceptance-readiness pre-flight matches all golden masters and rejects non-text input."
 fi
+
+# Issue #813: keep the journal-matching profiles aligned with the submission guidance.
+PROFILES="$HERE/../../references/journal_profiles"
+if grep -Fq '4,500 words for basic research or 3,500 words for clinical research, including Methods' "$PROFILES/JASN.md" &&
+   grep -Fq 'up to three Key Points (140 characters each)' "$PROFILES/JASN.md" &&
+   grep -Fq 'up to 6 figures and 6 tables' "$PROFILES/JASN.md" &&
+   ! grep -Eiq 'Significance Statement|3,000|8 combined|8-display-item' "$PROFILES/JASN.md"; then
+  echo "PASS: JASN profile records the updated Original Research requirements."
+else
+  echo "FAIL: JASN Original Research requirements are missing or outdated." >&2
+  status=1
+fi
+
+if grep -Fq 'JKMS requires a graphical abstract for original articles, review articles, special articles, case reports, and brief communications.' "$PROFILES/JKMS.md"; then
+  echo "PASS: JKMS profile lists the article types that require a graphical abstract."
+else
+  echo "FAIL: JKMS graphical abstract requirement is missing or incomplete." >&2
+  status=1
+fi
 exit "$status"
