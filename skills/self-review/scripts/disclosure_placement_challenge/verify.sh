@@ -41,6 +41,7 @@ ck "npj Digital Medicine (Methods) -> silent"        0 "$(fires --profile "$PROF
 # the case that exposed a stem bug: "Acknowledgments" is a BODY section, so the body is correct
 ck "Investigative Radiology (cover + Acknowledgments) -> silent" 0 "$(fires --profile "$PROF/Investigative_Radiology.md")"
 ck "EJPC (cover + Methods/Acknowledgements) -> silent" 0 "$(fires --profile "$PROF/European_Journal_of_Preventive_Cardiology.md")"
+ck "JKMS (cover letter and manuscript) -> silent" 0 "$(fires --profile "$PROF/JKMS.md")"
 ck "Diabetes & Metabolism J. (title page) -> fires"   1 "$(fires --profile "$PROF/Diabetes_Metabolism_Journal.md")"
 ck "British J. of Radiology (cover letter) -> fires"  1 "$(fires --profile "$PROF/British_Journal_of_Radiology.md")"
 
@@ -59,7 +60,7 @@ for j in npj_Digital_Medicine Investigative_Radiology JNIS Journal_of_Stroke Liv
          Journal_of_Clinical_Endocrinology_and_Metabolism; do
   ck "body-legitimate: $j" 0 "$(fires --profile "$PROF/$j.md")"
 done
-for j in Academic_Radiology JKMS British_Journal_of_Radiology Diabetes_Metabolism_Journal; do
+for j in Academic_Radiology British_Journal_of_Radiology Diabetes_Metabolism_Journal; do
   ck "not-in-body: $j" 1 "$(fires --profile "$PROF/$j.md")"
 done
 

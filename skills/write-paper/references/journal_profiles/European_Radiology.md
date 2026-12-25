@@ -7,7 +7,7 @@
 - **Impact Factor:** ~7.0 (2023–2024)
 - **Scope:** All subspecialties of diagnostic and interventional radiology; AI/machine learning in radiology
 - **Open Access option:** Yes (Springer Open Choice); fully OA version: European Radiology Experimental
-- **Language:** English (British English preferred)
+- **Language:** English (British or American spelling, used consistently)
 
 ---
 
@@ -62,30 +62,27 @@ Clinical relevance statement  Adding the radiomics model to size criteria identi
 
 ## Style Requirements
 
-### British English
+### English spelling
 
-Use British English throughout:
-- colour (not color), characterise (not characterize), optimise (not optimize)
-- focussed (not focused, though both acceptable)
+Use either British or American spelling consistently throughout the manuscript. [Mandatory Files](https://journals.myesr.org/eur-radiol/for-authors/mandatory-files/)
 
 ### Statistical Reporting
 
 European Radiology endorses EQUATOR reporting guidelines. Specify:
-- Exact p-values to 3 decimal places (P = .034, not P < .05); values < .001 reported as P < .001
+- Use italic lowercase *p*, a space on each side of the operator, and a leading zero (for example, *p* = 0.03). Give two decimal places except for very small values or values near the significance threshold.
 - 95% confidence intervals in parentheses
 - Effect sizes with units
 
 ### Number Formatting
 
 - Decimal separator: period (not comma) — European Radiology uses standard English number format
-- P values: no space between P and = (P = .034)
 - Percentages: [value]% without space
 
 ---
 
 ## Required Sections (Original Article)
 
-1. **Objectives** (not "Introduction" — European Radiology uses "Objectives")
+1. **Introduction** (maximum 400 words). [Article Types](https://journals.myesr.org/eur-radiol/for-authors/article-types/)
 2. **Methods** — Ethics approval, study design, participants, imaging, analysis, statistics
 3. **Results**
 4. **Discussion** — Typically includes Limitations as a subsection
@@ -133,7 +130,6 @@ or
 4. **No EQUATOR checklist** — must upload completed checklist (STROBE, STARD, TRIPOD, etc.) with submission
 5. **Underpowered study** — European Radiology expects adequate sample sizes; single-center studies with <100 participants rarely accepted for original articles
 6. **Statistical errors** — incomplete reporting of CIs, missing paired analyses for paired data
-7. **British English violations** — minor but reviewers flag it
 
 ---
 

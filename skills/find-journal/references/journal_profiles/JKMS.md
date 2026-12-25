@@ -5,7 +5,7 @@
 - **Publisher:** Korean Academy of Medical Sciences (KAMS)
 - **ISSN:** 1011-8934 (print) / 1598-6357 (electronic)
 - **Homepage:** https://jkms.org
-- **Author guidelines:** https://jkms.org (Author Information section)
+- **Author guidelines:** https://jkms.org/index.php?main=instruction
 - **Submission portal:** https://submit.jkms.org
 
 ## Scope
@@ -29,4 +29,6 @@ general medicine, Korean population, East Asian medicine, clinical epidemiology,
 - **Field:** General Medicine
 
 ## Special Notes
-JKMS is the flagship English-language generalist medical journal published by the Korean Academy of Medical Sciences, weekly online-only. References use Vancouver format with EndNote `jkms.ens` provided. Strict 3,000-word limit for original articles (Methods + Results + Discussion + Conclusion); abstract structured to 350 words (Background-Methods-Results-Conclusion). Submission requires title-page docx, main-body docx, tables/figures separate uploads, cover letter (addressed to EIC), per-author ICMJE COI, CRediT contributor declarations, and Data Availability Statement. APC charged on acceptance. AI policy follows ICMJE: disclose AI use in cover letter; AI cannot be listed as author. Typical review timeline ~8 weeks. Particularly receptive to Korean cohort studies with broad medical relevance and to single-institution observational work with clear clinical implications.
+JKMS is the flagship English-language generalist medical journal published by the Korean Academy of Medical Sciences, weekly online-only. References use Vancouver format with EndNote `jkms.ens` provided. Strict 3,000-word limit for original articles (Methods + Results + Discussion + Conclusion); abstract structured to 350 words (Background-Methods-Results-Conclusion). Submission requires title-page docx, main-body docx, tables/figures separate uploads, cover letter (addressed to EIC), per-author ICMJE COI, CRediT contributor declarations, and Data Availability Statement. Disclose AI use in both the cover letter and the submitted manuscript. Authorship is limited to people. Typical review timeline ~8 weeks. Particularly receptive to Korean cohort studies with broad medical relevance and to single-institution observational work with clear clinical implications.
+
+The original-article APC is payable on acceptance. The rate is KRW 1,287,000 for submissions before 1 January 2027 and KRW 1,540,000 for submissions on or after that date. The graphical abstract service costs a separate KRW 80,000. [Publication charges](https://jkms.org/index.php?main=charges)

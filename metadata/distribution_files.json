@@ -1518,8 +1518,8 @@
     },
     {
       "path": "skills/find-journal/references/journal_profiles/European_Radiology.md",
-      "size": 2511,
-      "sha256": "af21c7aa473f0be18fe2e843a7d6c34bf3171a177ae3f407f54847964b898679"
+      "size": 2574,
+      "sha256": "6e624e3c1cbba895fadd4445d72d46898f81d331f0885aa8556a5f62f8483ebb"
     },
     {
       "path": "skills/find-journal/references/journal_profiles/Hepatology_Communications.md",
@@ -1598,8 +1598,8 @@
     },
     {
       "path": "skills/find-journal/references/journal_profiles/JKMS.md",
-      "size": 2492,
-      "sha256": "2cac2d72b48ff8dabd2f9212d535ea3b8f8c61dcf97f015574595af30f9867f2"
+      "size": 2774,
+      "sha256": "df551581bc8d07bd5ba88187689ecc46c79ff42d58ffd26d7a944f41f76d10c1"
     },
     {
       "path": "skills/find-journal/references/journal_profiles/JMIR.md",
@@ -1728,8 +1728,8 @@
     },
     {
       "path": "skills/find-journal/references/journal_profiles/Medical_Image_Analysis.md",
-      "size": 1768,
-      "sha256": "96c0e1bf48e998f5d63ea412ea66c6cb218c21eabc876de660014a2e8f989e67"
+      "size": 2094,
+      "sha256": "6a7b6cb65ec475f529b316eccae966399a4bda004b0e1b3e347aeed823724f6c"
     },
     {
       "path": "skills/find-journal/references/journal_profiles/NEJM.md",
@@ -6493,8 +6493,8 @@
     },
     {
       "path": "skills/self-review/scripts/disclosure_placement_challenge/verify.sh",
-      "size": 6688,
-      "sha256": "695dbebf3c71404b46e9d3eaa051abb4bd815a30b0888c11479ffcffae7bb7a8"
+      "size": 6772,
+      "sha256": "6aaf01f36add55e1ed9aa9345920ac6f043f959f1dd223878b46465918785840"
     },
     {
       "path": "skills/self-review/scripts/refinement_regression.py",
@@ -7318,8 +7318,8 @@
     },
     {
       "path": "skills/write-paper/references/journal_profiles/Artificial_Intelligence_in_Medicine.md",
-      "size": 3492,
-      "sha256": "12a515fe526cb9cfcd09cabf168b9c47f2d1b6cb6918c74751bbb0f91d6558ff"
+      "size": 3623,
+      "sha256": "0a8d78a74e53b6c04e979951f99be5282c80ee7882337e04fbfe4ed503a6605a"
     },
     {
       "path": "skills/write-paper/references/journal_profiles/British_Journal_of_Clinical_Pharmacology.md",
@@ -7388,8 +7388,8 @@
     },
     {
       "path": "skills/write-paper/references/journal_profiles/European_Radiology.md",
-      "size": 7230,
-      "sha256": "414c8b21de8f343b407b4e336c93c7d2512151216b337e83795fcda55400a6a3"
+      "size": 7299,
+      "sha256": "0f40f221dde4b1c2e7f0d16edc36331685eda7d09690d5dd206184bc0ce65246"
     },
     {
       "path": "skills/write-paper/references/journal_profiles/Hepatology_Communications.md",
@@ -7463,8 +7463,8 @@
     },
     {
       "path": "skills/write-paper/references/journal_profiles/JKMS.md",
-      "size": 11442,
-      "sha256": "bd4fb2f56caf9d6b9a4ad2afb9bd30b7dd50a3e7889689039202a726e499351a"
+      "size": 11642,
+      "sha256": "73381347580e5c7f82cff372eb26e1343dbf84e71114025465e069186fbe8191"
     },
     {
       "path": "skills/write-paper/references/journal_profiles/JMIR.md",
@@ -7538,8 +7538,8 @@
     },
     {
       "path": "skills/write-paper/references/journal_profiles/Medical_Image_Analysis.md",
-      "size": 6828,
-      "sha256": "3f0c2d9ccc70e8b163326334f8ce52ef2eca83ad94b1b3738d44fb3661902cf8"
+      "size": 7168,
+      "sha256": "51dff204a02c168d6b8f1410cf6f8c16f1214fa56ec75e08cdddd508212875ec"
     },
     {
       "path": "skills/write-paper/references/journal_profiles/NEJM.md",

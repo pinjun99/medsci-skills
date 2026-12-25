@@ -52,6 +52,11 @@
 
 ### Fixed
 
+- **Journal profiles reflect updated submission rules.** JKMS now lists both AI disclosure locations,
+  so `/self-review` accepts disclosure in the manuscript. Its profile also updates figure formats,
+  graphical abstracts, and fees. European Radiology's profile corrects spelling, *p*-value formatting,
+  and the Introduction limit. Medical Image Analysis now lists the required Statement of Significance,
+  and Artificial Intelligence in Medicine lists its current open-access charge.
 - **`check_table_percentages` no longer guesses a denominator from a column that does not add up.** The
   sum of a column's counts is used only when it explains at least half of the cells, or a section's sum
   when it explains all of its rows but one. An "N at risk" row is read as the denominator of the rows

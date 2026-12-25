@@ -87,6 +87,7 @@ MedIA follows technical computing conventions rather than clinical statistical s
 
 ## Manuscript Format
 
+- **Statement of Significance** — upload a separate Word or PDF file containing every question from the Guide for Authors and a complete, relevant answer to each one.
 - **LaTeX strongly preferred** — use `elsarticle.cls` document class
 - **Microsoft Word** also accepted but less common
 - **Line numbering**: Required for review
@@ -105,6 +106,7 @@ MedIA follows technical computing conventions rather than clinical statistical s
 6. **Poor reproducibility** — missing implementation details, no code availability
 7. **Weak clinical motivation** — pure technical novelty without medical relevance may be redirected to computer vision venues
 8. **Unfair comparisons** — different training data, augmentation, or post-processing between proposed and baseline methods
+9. **Statement of Significance missing or deficient** — a missing statement or incomplete or irrelevant answers result in desk rejection without a chance to resubmit.
 
 ---
 
@@ -120,7 +122,7 @@ Should emphasize:
 
 ## Author Guidelines URL
 
-https://www.elsevier.com/journals/medical-image-analysis/1361-8415/guide-for-authors
+https://www.sciencedirect.com/journal/medical-image-analysis/publish/guide-for-authors
 
 ---
 

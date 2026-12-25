@@ -9,7 +9,7 @@
 - **Frequency**: Continuous
 - **Impact Factor**: ~6.2 (2024)
 - **Open Access**: Hybrid (subscription + Gold OA option)
-- **APC**: USD 3,310
+- **Open-access APC**: USD 3,440 before taxes. [Elsevier publishing options](https://www.sciencedirect.com/journal/artificial-intelligence-in-medicine)
 
 ## Manuscript Types and Word Limits
 

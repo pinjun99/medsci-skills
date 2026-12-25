@@ -5,7 +5,7 @@
 - **Publisher:** Elsevier
 - **ISSN:** 1361-8415 / 1361-8423
 - **Homepage:** https://www.sciencedirect.com/journal/medical-image-analysis
-- **Author guidelines:** https://www.elsevier.com/journals/medical-image-analysis/1361-8415/guide-for-authors
+- **Author guidelines:** https://www.sciencedirect.com/journal/medical-image-analysis/publish/guide-for-authors
 
 ## Scope
 Medical Image Analysis publishes original research on computational methods for medical image analysis, including segmentation, registration, detection, classification, and reconstruction. The journal bridges computer science and medical imaging, emphasizing novel algorithms validated on medical image data across all modalities (CT, MRI, X-ray, pathology, microscopy, ultrasound).
@@ -26,3 +26,5 @@ medical image analysis, image segmentation, image registration, object detection
 
 ## Special Notes
 Medical Image Analysis is the premier journal for computational medical image analysis research. It expects rigorous technical methodology with quantitative evaluation on medical datasets. Papers typically require comparison against state-of-the-art methods, ablation studies, and evaluation on multiple datasets. Clinical validation is valued but not required if the technical contribution is substantial. The journal has high standards for reproducibility.
+
+Submit a separate Word or PDF Statement of Significance with every publisher question and a complete, relevant answer to each. Missing or inadequate statements result in desk rejection without a chance to resubmit. [Guide for Authors](https://www.sciencedirect.com/journal/medical-image-analysis/publish/guide-for-authors)

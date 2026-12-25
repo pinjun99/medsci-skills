@@ -9,7 +9,7 @@
 - **ISSN:** 1011-8934 (print, legacy) / 1598-6357 (electronic)
 - **Scope:** General medical journal covering all medical specialties — clinical and basic science, public health, epidemiology. Particular receptivity to Korean and Asian population studies.
 - **Open Access:** Yes — fully open access; indexed in PubMed/MEDLINE, SCIE, Scopus
-- **APC (Article Processing Charge):** Charged on acceptance (verify current rate at jkms.org); editing fee for graphical abstracts included in APC
+- **APC (Article Processing Charge):** Payable on acceptance. For original articles, KRW 1,287,000 for submissions before 1 January 2027 and KRW 1,540,000 for submissions on or after that date. The graphical abstract service costs a separate KRW 80,000. [Publication charges](https://jkms.org/index.php?main=charges)
 - **Language:** English only (manuscripts and submission)
 
 ---
@@ -85,11 +85,11 @@ Additional title-page-level requirements: Author affiliations with full postal a
 
 ## Figure and Table Requirements
 
-- **Format:** Figures as PPT, PDF, GIF, JPG, or TIFF; tables in separate file
+- **Format:** Submit figures as PPT or PDF. Upload tables separately.
 - **Resolution:** 300 DPI minimum for raster images; 600 DPI for line art
 - **Color:** Color in online publication; design for grayscale legibility if possible
 - **Maximum figures:** 6 for original articles; 4 for case reports; 3 for brief communications
-- **Graphical abstract:** Optional for Original/Case/Review article types; PPT/PDF/GIF/JPG/TIFF; editing fee included in APC
+- **Graphical abstract:** Required for original, review and special articles, case reports, and brief communications. Submit one image following the figure guidelines.
 - **Tables:** Uploaded separately, not embedded in main body docx
 
 ---
@@ -110,9 +110,10 @@ Additional title-page-level requirements: Author affiliations with full postal a
 |---|---|---|
 | Title page | `Style Guide for JKMS Title` template (.docx) | Title, short title, authors with ORCID, affiliations, corresponding author, funding |
 | Main body | `Style Guide for JKMS Text` template (.docx) | IMRAD layout |
-| Cover letter | `Style Guide for JKMS cover letter` template (.docx) | Addressed to EIC; scientific value, COI, ethics, duplicate-submission, authorship declarations |
+| Cover letter | `Style Guide for JKMS cover letter` template (.docx) | Addressed to EIC. Include scientific value, COI, ethics, duplicate-submission and authorship declarations, and disclose any AI use. |
 | Tables | Separate file | Not embedded in body |
-| Figures | Separate upload | PPT/PDF/GIF/JPG/TIFF |
+| Figures | Separate upload | PPT or PDF |
+| Graphical abstract | Separate upload | Required for original, review and special articles, case reports, and brief communications |
 | ICMJE Disclosure Form | Per author (ICMJE standard 13-item) | All authors complete and sign |
 | CRediT contributor role taxonomy | Required | Standardized author role declarations |
 | Data sharing statement | Required (post-July 2018) | ICMJE-compliant |
@@ -126,7 +127,7 @@ Additional title-page-level requirements: Author affiliations with full postal a
 3. **Insufficient ethics documentation** — IRB number, Helsinki declaration, and (where applicable) trial registration are all required at submission.
 4. **Reference format non-compliance** — Vancouver style with EndNote `jkms.ens` is expected; hand-typed or inconsistent reference lists trigger pre-review return.
 5. **Missing Data Availability Statement** — mandatory for submissions after July 2018; reviewers and editors check this.
-6. **AI use undisclosed** — generative-AI assistance must be declared in cover letter; failure to disclose triggers ethics review.
+6. **AI use undisclosed** — disclose AI use in both the cover letter and the submitted manuscript.
 
 ---
 
@@ -147,7 +148,7 @@ JKMS is well-suited for:
 
 ## AI Disclosure Policy
 
-- Generative AI assistance (writing aids, language editing) must be disclosed in the cover letter
+- Describe how AI was used in both the cover letter and the submitted manuscript.
 - AI cannot be listed as an author
 - AI-generated images require prior editor permission (refer to journal communication policy)
 - Generative AI was not used to create or alter images, figures, or tables (declared in cover letter when applicable)
@@ -156,7 +157,7 @@ JKMS is well-suited for:
 
 ## Author Guidelines URL
 
-https://jkms.org (Author Information section); detailed PDF: JKMS-Information-202602.pdf (distributed with submission package)
+https://jkms.org/index.php?main=instruction
 
 ---
 
@@ -188,8 +189,8 @@ End-to-end submission mechanics — use as the JKMS submission checklist.
 - Figures separate (PPT/PDF, panel labels A/B/C); Tables at end of text. Sequence: …Discussion → **References → Figure legends → Tables**.
 - Structured abstract ≤350 (Background/Methods/Results/Conclusion); main text ≤3,000; keywords 3–5 capitalized semicolon MeSH.
 
-**Graphical Abstract (required for Original Articles):**
-- JKMS provides **no fixed template**; after acceptance an external illustrator re-styles it (fee in APC). Submit a clear **draft** (PPT, separated objects) — illustrator edits faster when figure/conclusion/numbers are placed explicitly.
+**Graphical Abstract**
+- Required for original, review and special articles, case reports, and brief communications. Submit a clear draft in PPT with editable objects. JKMS lists the graphical abstract service separately at KRW 80,000. [Publication charges](https://jkms.org/index.php?main=charges)
 - Build non-AI (matplotlib + Servier/BioArt) per `make-figures/SKILL.md` → *Journal AI-Image Policies*. 4-block layout (Purpose/Methods/Results/Conclusions) works well. python-pptx + Mac-compat (`app.xml` sync, no TIFF).
 
 **Portal declaration answers (typical observational study):**
@@ -200,5 +201,5 @@ End-to-end submission mechanics — use as the JKMS submission checklist.
 
 **DOI hyperlink pitfall:** surgical docx reference replacement leaves `<w:hyperlink>` DOIs that `p.runs` misses — strip them, verify via PDF proof (`submission-portal-verification.md` §1).
 
-- **AI-use disclosure placement**: Cover letter
-  <!-- machine-read by /self-review check_classical_style.py --profile; source: this profile's own "Generative AI assistance (writing aids, language editing) must be disclosed in the cover letter" -->
+- **AI-use disclosure placement**: Cover letter and submitted manuscript (body)
+  <!-- Read by /self-review check_classical_style.py --profile. See the JKMS contributor instructions on AI-assisted technology. -->
