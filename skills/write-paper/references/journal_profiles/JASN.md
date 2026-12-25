@@ -16,37 +16,34 @@
 
 | Type | Body Word Limit | Abstract | References | Figures/Tables |
 |------|----------------|----------|------------|----------------|
-| Original Article | 3000 words | 250 words | 50 | 8 (combined) |
+| Original Research Article | 4,500 words (basic research) or 3,500 words (clinical research) | 300 words | 50 | 6 figures and 6 tables |
 | Brief Communication | 1500 words | 250 words | 15 | 4 (combined) |
 | Review | 4000 words | 200 words | No limit | No limit |
 | Clinical Practice Points | 1500 words | None | 15 | 2 (combined) |
 
-*Note: Body word limit excludes Significance Statement, Methods, references, figure legends, and tables.*
+*For Original Research Articles, count Methods toward the body word limit and exclude references, figure legends, and tables.*
 
 ---
 
 ## Abstract Requirements
 
-**Structured abstract, 250 words maximum:**
+**Original Research Article structured abstract, 300 words maximum:**
 Headings must be exactly:
 - **Background:** [Clinical problem and study rationale]
 - **Methods:** [Design, population, exposure/intervention, outcomes, statistical tests]
 - **Results:** [Primary and secondary results with effect sizes, 95% CIs, and exact p-values]
 - **Conclusions:** [Main takeaway message and clinical implications]
 
-**Significance Statement (Mandatory for Original Articles):**
-- A separate section of **120 words or less** written for a general clinical audience.
-- Positioned immediately before the abstract.
-- Clearly states the main clinical or scientific message and its impact on the field.
-- Avoids dense jargon; uses "kidney" instead of "renal" where possible.
+**Key Points (required for Original Research Articles):**
+- Provide up to three Key Points, each at most 140 characters.
 
 ---
 
-## Required Sections (Original Article)
+## Required Sections (Original Research Article)
 
 1. **Title Page**
-2. **Significance Statement** (max 120 words)
-3. **Structured Abstract** (max 250 words)
+2. **Key Points** (up to three, each at most 140 characters)
+3. **Structured Abstract** (max 300 words)
 4. **Introduction** (brief, ending with explicit study objective)
 5. **Methods** (positioned after Introduction; must detail study population, ethics, and statistics)
 6. **Results** (primary outcomes first, followed by secondary outcomes)
@@ -70,11 +67,14 @@ Headings must be exactly:
 
 ## Figures
 
-- **Maximum**: 8 figures/tables combined.
+- **Maximum for Original Research Articles**: 6 figures and 6 tables.
 - **Resolution**: 300 DPI minimum for half-tones, 1200 DPI for line drawings.
 - **Format**: EPS, TIFF, or PDF.
-- **Color**: Color is free online; authors may be charged for print color (verify on acceptance).
 - **Graphical Abstracts**: Welcomed and highly encouraged.
+
+## Publication Charges
+
+- Non-members pay USD 550 per color page and USD 77 per manuscript page. ASN members receive a 10% discount. [Publication charges](https://journals.lww.com/asnjournals/pages/article-processing-charges)
 
 ---
 
@@ -110,7 +110,7 @@ Should include:
 
 ## Author Guidelines URL
 
-https://journals.lww.com/jasn/Pages/instructionsforauthors.aspx
+https://journals.lww.com/asnjournals/pages/information-for-authors
 
 ---
 
@@ -126,6 +126,4 @@ JASN is the flagship journal of the ASN and is best suited for landmark clinical
 | Emphasis | Fundamental Mechanisms & Major Trials | Disease Pathology & Basic Breakthroughs | Clinical Practice & Observational Cohorts |
 
 ## Verification
-- **Source:** JASN Instructions to Authors, read during maintainer review of PR #330 — verification record: https://github.com/Aperivue/medsci-skills/pull/330#issuecomment-4968075916
-- **Date:** 2026-07-14
-- **Note:** the 3,000-word body ("excluding methods, references, figure legends, and tables"), the ≤120-word Significance Statement and the 8-display-item cap were each confirmed against the journal's own instructions. A direct URL is not recorded here because none was captured at the time and the publisher blocks automated retrieval; supplying one now would be a guess, not a citation. Replace this with the canonical instructions URL when someone next opens it.
+- **Source:** [Issue #813](https://github.com/Aperivue/medsci-skills/issues/813) records the 2026-12-25 comparison with JASN's author information and publication charges pages.

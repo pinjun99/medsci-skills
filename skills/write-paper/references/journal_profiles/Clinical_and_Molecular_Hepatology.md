@@ -17,7 +17,7 @@
 
 | Type | Body Word Limit | Abstract | References | Figures/Tables |
 |------|----------------|----------|------------|----------------|
-| Original Article | 6,000 (incl. abstract, refs, tables, figure legends) | 250 words structured | 50 | 8 (max 6 panels per figure) |
+| Original Article | 6,000 (excludes abstract, references, tables, and figure legends) | 250 words structured | 50 | 8 (max 6 panels per figure) |
 | Review Article | 5,000 | [TODO: verify] | [TODO: verify] | 8 |
 | Editorial | 1,500 | — | 20 | 1 |
 | Letter to the Editor | 800 | None | 15 | 1 (max 6 authors) |
